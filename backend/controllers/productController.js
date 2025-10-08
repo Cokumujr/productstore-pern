@@ -18,7 +18,6 @@ export const getProducts = async (req, res) => {
 
 };
 
-
 //getting a single product
 export const getProduct = async (req, res) => {
 
